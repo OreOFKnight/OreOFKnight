@@ -1,10 +1,10 @@
-# Hey! I'm OreOFDAY
+# Hello! I'm OreOFDAY
 
 I love technology and I'm currently learning and building projects using different programming languages.
 
 I use Fedora as my main operating system.
 
-## Programming Languages
+## Skills
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
