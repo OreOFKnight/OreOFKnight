@@ -15,8 +15,6 @@ I use Fedora as my main operating system.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="45" height="45"/>
 </p>
 
-## My Projects
-
 ## About Me
 
 - Curious about learning new technologies
